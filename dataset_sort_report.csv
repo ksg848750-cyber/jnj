@@ -1,0 +1,77 @@
+player_name,video_name,shoulder_separation_ratio,z_depth_diff,classification
+joe root,07.mp4,0.0165,0.2057,Accepted
+joe root,09.mp4,0.0347,0.1561,Accepted
+joe root,091.mp4,0.0199,0.1701,Accepted
+joe root,0965.mp4,0.0286,0.1428,Accepted
+joe root,098.mp4,0.02,0.1934,Accepted
+joe root,09876.mp4,0.0217,0.1546,Accepted
+joe root,2.mp4,0.0193,0.1852,Accepted
+joe root,76.mp4,0.0468,0.1191,Accepted
+joe root,86.mp4,0.0311,0.154,Accepted
+joe root,87.mp4,0.014,0.2184,Accepted
+joe root,98.mp4,0.0361,0.1425,Accepted
+joe root,gu.mp4,0.016,0.1552,Accepted
+joe root,k.mp4,0.0238,0.1672,Accepted
+joe root,kuh.mp4,0.0282,0.1466,Accepted
+joe root,l.mp4,0.0282,0.1466,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.01.39 AM.mp4,0.012,0.2904,Borderline
+joe root,WhatsApp Video 2026-06-05 at 12.01.41 AM.mp4,0.0147,0.2175,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.02.32 AM.mp4,0.0219,0.184,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.02.33 AM.mp4,0.0152,0.1829,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.02.36 AM.mp4,0.0306,0.164,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.02.37 .mp4,0.0434,0.1539,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.02.37 A.mp4,0.0434,0.1539,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.02.37 AM.mp4,0.0359,0.1614,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.02.38 AM.mp4,0.0175,0.1478,Accepted
+joe root,WhatsApp Video 2026-06-05 at 12.02.39 AM.mp4,0.0235,0.2101,Accepted
+Steve Smith,13.mp4,0.0206,0.5245,Rejected
+Steve Smith,14.mp4,0.0232,0.4623,Rejected
+Steve Smith,15.mp4,0.0245,0.4713,Rejected
+Steve Smith,16.mp4,0.0228,0.4935,Rejected
+Steve Smith,17.mp4,0.0297,0.4769,Rejected
+Steve Smith,18.mp4,0.0208,0.4692,Rejected
+Steve Smith,19.mp4,0.0206,0.4707,Rejected
+Steve Smith,20.mp4,0.0213,0.1855,Accepted
+Steve Smith,21.mp4,0.0361,0.2295,Borderline
+Steve Smith,22.mp4,0.0229,0.2211,Borderline
+Steve Smith,23.mp4,0.0222,0.2007,Accepted
+Steve Smith,24.mp4,0.0127,0.1898,Accepted
+Steve Smith,25.mp4,0.0298,0.1862,Accepted
+Steve Smith,26.mp4,0.0156,0.2144,Accepted
+Steve Smith,54.mp4,0.0139,0.4924,Rejected
+Steve Smith,7.mp4,0.0233,0.4814,Rejected
+Steve Smith,ch.mp4,0.0233,0.4814,Rejected
+Steve Smith,chskxj.mp4,0.0275,0.2298,Borderline
+Steve Smith,cjkz.mp4,0.0109,0.2818,Borderline
+Steve Smith,hh.mp4,0.0309,0.1974,Accepted
+Steve Smith,WhatsApp Video 2026-06-07 at 4.27.17 PM.mp4,0.013,0.2282,Borderline
+Steve Smith,WhatsApp Video 2026-06-07 at 4.27.26 PM.mp4,0.0362,0.1811,Accepted
+Steve Smith,WhatsApp Video 2026-06-07 at 4.27.28 PM.mp4,0.0354,0.2074,Accepted
+Steve Smith,WhatsApp Video 2026-06-07 at 4.49.30 PM.mp4,0.0165,0.2419,Borderline
+Steve Smith,WhatsApp Video 2026-06-07 at 4.50.30 PM.mp4,0.0214,0.4927,Rejected
+Steve Smith,ydgca.mp4,0.0139,0.4924,Rejected
+Virat Kohli,cc.mp4,0.0208,0.1357,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.29.05 AM.mp4,0.032,0.2065,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.29.07 AM.mp4,0.0322,0.0824,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.09 .mp4,0.022,0.1244,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.09 A.mp4,0.0351,0.1068,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.09 AM.mp4,0.0376,0.1397,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.10 .mp4,0.0213,0.1569,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.10 AM.mp4,0.0279,0.1183,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.11 .mp4,0.019,0.2339,Borderline
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.11 A.mp4,0.075,0.018,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.11 AM.mp4,0.0266,0.2386,Borderline
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.12 .mp4,0.0443,0.0704,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.12 A.mp4,0.0139,0.2066,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.12 AM.mp4,0.0146,0.201,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.13 .mp4,0.036,0.1079,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.13 87.mp4,0.0478,0.0906,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.13 AM.mp4,0.0401,0.1488,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.13 ih.mp4,0.0305,0.1121,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.14 A.mp4,0.0081,0.2136,Rejected
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.14 AM.mp4,0.0212,0.1794,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.14 AMkk.mp4,0.0203,0.1387,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.14 AMnj.mp4,0.0145,0.1247,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.15 AM09.mp4,0.023,0.1236,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.15 AM0976.mp4,0.0216,0.0658,Accepted
+Virat Kohli,WhatsApp Video 2026-06-05 at 12.30.15 AM54.mp4,0.0099,0.2011,Rejected

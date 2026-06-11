@@ -1,0 +1,14 @@
+__pycache__/
+api_outputs/
+api_uploads/
+dataset/
+dataset_clean/
+processed_data/
+*.parquet
+*.task
+*.mp4
+*.log
+*.png
+.venv/
+node_modules/
+.DS_Store
